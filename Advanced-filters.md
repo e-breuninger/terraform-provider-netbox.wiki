@@ -1,0 +1,1 @@
+Placeholder page: Do we use the technical filter definitions by netbox (__n for not) or some more readable option (_not for not).
